@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+}
+
+p {
+  font-family: "VT323", monospace;
+}
+
+label {
+  font-family: "VT323", monospace;
+}
+
+input {
+  font-family: "VT323", monospace;
+}
+
+.receipt-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 200px;
+  font-size: 3rem;
+}
+
+#grand-total {
+  font-size: 4rem;
+  font-weight: 600;
+}
